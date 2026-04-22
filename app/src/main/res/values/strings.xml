@@ -1,0 +1,17 @@
+<resources>
+    <string name="app_name">Formularios</string>
+    <string name="hint_name">Nombre</string>
+    <string name="help_requerid">Obligatorio</string>
+    <string name="hint_surname">Apellidos</string>
+    <string name="hint_heigth">Estatura</string>
+    <string name="help_min_height">Minimo 50cm</string>
+    <string name="hint_date_birth">Fecha de nacimiento</string>
+    <string name="hint_place_born">Lugar de nacimiento</string>
+    <string name="hint_country">País</string>
+    <string name="hint_notes">Notas</string>
+    <string name="dialog_title">Datos recolectados</string>
+    <string name="dialog_ok">Limpiar</string>
+    <string name="dialog_cancel">Cancelar</string>
+    <string name="error_name_required">Debe ingresar el nombre</string>
+    <string name="help_min_height_valid">Debe ser mayor o igual a 50cm</string>
+</resources>
